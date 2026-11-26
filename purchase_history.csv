@@ -1,0 +1,30 @@
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCost,totalCost,location
+2026-03-30 08:38:22,1001,Notebook A5,Bright Supplies,+256-700-111111,40,4.50,180.00,MainStore
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCost,totalCost,location
+2026-03-30 08:38:22,1002,Blue Pen Pack,Kampala Office Mart,+256-700-222222,7,2.20,15.40,Warehouse-1
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCost,totalCost,location
+2026-03-30 08:38:22,1003,Desk Marker Set,EduTech Traders,+256-700-333333,15,6.75,101.25,MainStore
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCost,totalCost,location
+2026-03-30 08:46:29,1,pencils,pelican,0751009259,10,5000.00,50000.00,Mengo
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCost,totalCost,location
+2026-03-30 08:52:09,1,pencils,pelican,0751009259,10,5000.00,50000.00,Mengo
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCostUGX,totalCostUGX,location
+2026-04-02 16:09:01,1009,sweets,Reagan,0751009259,100,200000.00,20000000.00,Kisubi
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCostUGX,totalCostUGX,location
+2026-04-02 16:12:11,1004,Dolls,Evelyn,0781654712,10,60000.00,600000.00,Kisubi
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCostUGX,totalCostUGX,location
+2026-04-28 17:12:42,6001,sweets,kiige,0055747,500,200.00,100000.00,nairobi
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCostUGX,totalCostUGX,location
+2026-04-28 19:10:12,8002,books2,picfare,057547457,500,1000.00,500000.00,mengo
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCostUGX,totalCostUGX,location
+2026-04-28 19:13:02,1004,Dolls,jfhkdsh,070889797,50,60000.00,3000000.00,Kisubi
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCostUGX,totalCostUGX,location
+2026-05-07 11:25:51,7001,soap,mukwano,0701278889,10,6000.00,60000.00,Namirembe
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCostUGX,totalCostUGX,location
+2026-05-07 13:09:33,2020,candy,bigbang,073228393,1111111111,200.00,222222222200.00,mengo
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCostUGX,totalCostUGX,location
+2026-05-07 17:20:15,4040,reams,Picfare,0751009259,500,20000.00,10000000.00,Entebbe
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCostUGX,totalCostUGX,location
+2026-05-07 17:25:56,1002,Blue Pen Pack,Kampala Office Mart,+256-700-222222,10,2.20,22.00,Warehouse-1
+timestamp,productId,productName,supplierName,supplierContact,quantity,unitCostUGX,totalCostUGX,location
+2026-05-07 21:08:12,3005,56,reagan,gjhgj,5,1000.00,5000.00,6864

@@ -1,0 +1,11 @@
+service\TabularExportServiceTest.class
+model\UserRoleTest.class
+repository\CsvInventoryRepositoryTest.class
+repository\SqliteProductRepositoryTest.class
+ui\InventoryPanelExportTest.class
+service\ExportFileNamesTest.class
+ui\ReportsPanelTest.class
+ui\ThemeManagerTest.class
+ui\PointOfSalePanelTest.class
+service\InventoryServiceTest.class
+ui\SalesProfitPanelTest.class

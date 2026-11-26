@@ -1,0 +1,40 @@
+timestamp,productId,productName,action,quantity,balanceAfter,location
+30/03/2026 08:38,1001,Notebook A5,SEED,40,40,MainStore
+timestamp,productId,productName,action,quantity,balanceAfter,location
+30/03/2026 08:38,1002,Blue Pen Pack,SEED,7,7,Warehouse-1
+timestamp,productId,productName,action,quantity,balanceAfter,location
+30/03/2026 08:38,1003,Desk Marker Set,SEED,15,15,MainStore
+timestamp,productId,productName,action,quantity,balanceAfter,location
+30/03/2026 08:46,1,pencils,ADD,10,10,Mengo
+timestamp,productId,productName,action,quantity,balanceAfter,location
+30/03/2026 08:52,1,pencils,RESTOCK,10,60,Mengo
+timestamp,productId,productName,action,quantity,balanceAfter,location
+30/03/2026 08:52,1,pencils,SALE,5,55,Mengo
+timestamp,productId,productName,action,quantity,balanceAfter,location
+02/04/2026 16:09,1009,sweets,ADD,100,100,Kisubi
+timestamp,productId,productName,action,quantity,balanceAfter,location
+02/04/2026 16:12,1004,Dolls,ADD,10,10,Kisubi
+timestamp,productId,productName,action,quantity,balanceAfter,location
+28/04/2026 17:12,6001,sweets,ADD,500,500,nairobi
+timestamp,productId,productName,action,quantity,balanceAfter,location
+28/04/2026 19:10,8002,books2,ADD,500,500,mengo
+timestamp,productId,productName,action,quantity,balanceAfter,location
+28/04/2026 19:12,1,pencils,DELETE,55,0,Mengo
+timestamp,productId,productName,action,quantity,balanceAfter,location
+28/04/2026 19:13,1004,Dolls,RESTOCK,50,60,Kisubi
+timestamp,productId,productName,action,quantity,balanceAfter,location
+28/04/2026 19:13,8002,books2,SALE,400,100,mengo
+timestamp,productId,productName,action,quantity,balanceAfter,location
+2026-05-07 11:25:51,7001,soap,ADD,10,10,Namirembe
+timestamp,productId,productName,action,quantity,balanceAfter,location
+2026-05-07 13:09:33,2020,candy,ADD,1111111111,1111111111,mengo
+timestamp,productId,productName,action,quantity,balanceAfter,location
+2026-05-07 17:20:15,4040,reams,ADD,500,500,Entebbe
+timestamp,productId,productName,action,quantity,balanceAfter,location
+2026-05-07 17:24:26,7001,soap,DELETE,10,0,Namirembe
+timestamp,productId,productName,action,quantity,balanceAfter,location
+2026-05-07 17:25:56,1002,Blue Pen Pack,RESTOCK,10,17,Warehouse-1
+timestamp,productId,productName,action,quantity,balanceAfter,location
+2026-05-07 17:27:24,1002,Blue Pen Pack,SALE,10,7,Warehouse-1
+timestamp,productId,productName,action,quantity,balanceAfter,location
+2026-05-07 21:08:12,3005,56,ADD,5,5,6864

@@ -1,0 +1,11 @@
+id|name|barcode|location|quantity|unitOfMeasure|price|reorderLevel|supplierName|supplierContact
+1001|Notebook A5|NBK-1001|MainStore|40|units|4.50|10|Bright Supplies|+256-700-111111
+1002|Blue Pen Pack|PEN-2002|Warehouse-1|7|Packs|2.20|8|Kampala Office Mart|+256-700-222222
+1003|Desk Marker Set|MRK-3003|MainStore|15|units|6.75|6|EduTech Traders|+256-700-333333
+1004|Dolls|0765459033|Kisubi|60|units|60000.00|4|jfhkdsh|070889797
+1009|sweets|0743665814|Kisubi|100|units|200000.00|5|Reagan|0751009259
+2020|candy|3030|mengo|11|units|200.00|50|bigbang|073228393
+3005|black books|32547|Bakuli|5|units|1000.00|4|reagan|0751009259
+4040|reams|4005|Entebbe|100|units|20000.00|50|reagan|0701278889
+6001|green_chilli|2342|nairobi|600|units|200.00|200|kiige|0055747
+8002|books2|5002|mengo|100|units|1000.00|30|picfare|057547457

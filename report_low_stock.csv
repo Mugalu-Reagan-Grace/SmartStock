@@ -1,0 +1,3 @@
+id,name,location,quantity,unitOfMeasure,reorderLevel,supplierName,supplierContact
+1002,"Blue Pen Pack","Warehouse-1",7,"Packs",8,"Kampala Office Mart","+256-700-222222"
+2020,"candy","mengo",11,"units",50,"bigbang","073228393"

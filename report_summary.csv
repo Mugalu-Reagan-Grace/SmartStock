@@ -1,0 +1,9 @@
+metric,value
+generatedAt,"2026-11-24 21:18:32"
+productCount,10
+stockValuationUGX,25827496.65
+productsWithStock,10
+productsOutOfStock,0
+salesRecorded,3
+restocksRecorded,3
+lowStockItems,2
